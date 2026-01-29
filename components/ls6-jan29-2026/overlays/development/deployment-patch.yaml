@@ -13,5 +13,4 @@ spec:
     spec:
       containers:
         - name: streamlit-app
-          image: quay.io/redhat-ai-dev/agentic-sample:latest
-
+          image: quay.io/maysunfaisal/ls6-jan29-2026:4171aa67a53ef7e5cf3b93147774ea51a30e81a3@sha256:881e7ad5f2700aba91e07294aa7b07070c736e754cfa2d866f5627ca31157464
