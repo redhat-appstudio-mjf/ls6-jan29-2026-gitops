@@ -1,0 +1,6 @@
+apiVersion: "pipelinesascode.tekton.dev/v1alpha1"
+kind: Repository
+metadata:
+  name: ls6-jan29-2026-repository
+spec:
+  url: https://github.com/redhat-appstudio-mjf/ls6-jan29-2026

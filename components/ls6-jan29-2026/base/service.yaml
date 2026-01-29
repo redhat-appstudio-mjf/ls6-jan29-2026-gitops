@@ -1,0 +1,18 @@
+# Service for Streamlit UI Application
+apiVersion: v1
+kind: Service
+metadata:
+  labels:
+    app.kubernetes.io/instance: ls6-jan29-2026
+    app.kubernetes.io/managed-by: kustomize
+    app.kubernetes.io/name: ls6-jan29-2026
+  name: ls6-jan29-2026
+spec:
+  ports:
+    - port: 8501
+      protocol: TCP
+      targetPort: 8501
+      name: http
+  selector:
+    app.kubernetes.io/instance: ls6-jan29-2026
+
